@@ -1,0 +1,11 @@
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/bin/Debug/net8.0/VolunteerManagement.Domain.deps.json
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/bin/Debug/net8.0/VolunteerManagement.Domain.dll
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/bin/Debug/net8.0/VolunteerManagement.Domain.pdb
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/VolunteerManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/VolunteerManagement.Domain.AssemblyInfoInputs.cache
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/VolunteerManagement.Domain.AssemblyInfo.cs
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/VolunteerManagement.Domain.csproj.CoreCompileInputs.cache
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/VolunteerManagement.Domain.dll
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/refint/VolunteerManagement.Domain.dll
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/VolunteerManagement.Domain.pdb
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.Domain/obj/Debug/net8.0/ref/VolunteerManagement.Domain.dll

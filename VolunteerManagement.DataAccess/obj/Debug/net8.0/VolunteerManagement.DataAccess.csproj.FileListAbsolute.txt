@@ -1,0 +1,17 @@
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.csproj.AssemblyReference.cache
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.AssemblyInfoInputs.cache
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.AssemblyInfo.cs
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.csproj.CoreCompileInputs.cache
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/bin/Debug/net8.0/VolunteerManagement.DataAccess.deps.json
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/bin/Debug/net8.0/VolunteerManagement.DataAccess.runtimeconfig.json
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/bin/Debug/net8.0/VolunteerManagement.DataAccess.dll
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/bin/Debug/net8.0/VolunteerManagement.DataAccess.pdb
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/bin/Debug/net8.0/VolunteerManagement.Domain.dll
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/bin/Debug/net8.0/VolunteerManagement.Domain.pdb
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/Voluntee.BD74DC0F.Up2Date
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.dll
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/refint/VolunteerManagement.DataAccess.dll
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.pdb
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/VolunteerManagement.DataAccess.genruntimeconfig.cache
+/Users/alinacuraciov/RiderProjects/VolunteerManagement/VolunteerManagement.DataAccess/obj/Debug/net8.0/ref/VolunteerManagement.DataAccess.dll
